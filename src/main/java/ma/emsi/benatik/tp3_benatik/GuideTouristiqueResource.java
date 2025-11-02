@@ -20,6 +20,4 @@ public class GuideTouristiqueResource {
     public String getGuide(@PathParam("ville_ou_pays") String ville_ou_pays) {
         return client.ask(ville_ou_pays);
     }
-
-
 }
